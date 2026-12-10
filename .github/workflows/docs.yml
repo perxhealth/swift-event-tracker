@@ -21,11 +21,11 @@ jobs:
     runs-on: macos-latest
 
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3
     - name: Set up Pages
-      uses: actions/configure-pages@v1
+      uses: actions/configure-pages@9a141972ca62e4def3a31137a5a086ba5c58572a # v1
     - name: Generate Docs
-      uses: fwcd/swift-docc-action@v1
+      uses: fwcd/swift-docc-action@3c0d98e9eb344aa66952020b4cecda0eb8b69858 # v1
       with:
         target: Tracker
         output: ./public
@@ -33,7 +33,7 @@ jobs:
         disable-indexing: 'true'
         hosting-base-path: swift-event-tracker
     - name: Upload artifact
-      uses: actions/upload-pages-artifact@v1
+      uses: actions/upload-pages-artifact@84bb4cd4b733d5c320c9c9cfbc354937524f4d64 # v1
       with:
         path: ./public
 
@@ -46,4 +46,4 @@ jobs:
 
     steps:
     - name: Deploy Docs
-      uses: actions/deploy-pages@v1
+      uses: actions/deploy-pages@f27bcc15848fdcdcc02f01754eb838e44bcf389b # v1
